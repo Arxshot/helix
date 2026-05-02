@@ -9,4 +9,7 @@
 
 book/theme/highlight.js linguist-vendored
 runtime/queries/**/*.scm linguist-language=Tree-sitter-Query
+*.scm linguist-language=Scheme
+
 Cargo.lock text
+
